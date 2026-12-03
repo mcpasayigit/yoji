@@ -40,10 +40,10 @@ $yj_t = function ($v) use ($yj_lang) {
  *    labels: tema CSS'indeki ikon sınıfı (string) ya da ['img' => 'yol'] (görsel ikon)
  * ------------------------------------------------------------------------- */
 $yj_og = [
-    ['name' => ['tr' => 'Classic',          'en' => 'Signature Tart'],   'img' => 'urunler/yoji_f_classic.png',    'labels' => ['sig-tart-gf', 'sig-tart-the-og'], 'desc' => ['tr' => 'Taze, pürüzsüz ve tam kıvamında dengeli.', 'en' => 'Fresh, smooth and perfectly balanced.']],
-    ['name' => ['tr' => 'Choccy',           'en' => 'Choccy'],           'img' => 'urunler/yoji_f_choccy.png',     'labels' => ['chocolate-gf-vf'],                 'desc' => ['tr' => 'Yoğun çikolata aroması; iddialı ve doyurucu.', 'en' => 'Rich chocolate flavour, bold and indulgent.']],
-    ['name' => ['tr' => 'Çilek',            'en' => 'Strawberry Cream'], 'img' => 'urunler/yoji_f_strawberry.png', 'labels' => ['strawberry-cream-gf'],             'desc' => ['tr' => 'Gerçek çileklerle hazırlanan kremamsı çilek aroması.', 'en' => 'Creamy strawberry flavour made with real strawberries.']],
-    ['name' => ['tr' => 'Acai',             'en' => 'Açaí'],             'img' => 'urunler/yoji_f_acai.png',       'labels' => ['acai-gf-vf', 'acai-organic-acai', 'acai-sustainably'], 'desc' => ['tr' => 'Premium organik açaí ile dolu, iddialı orman meyvesi aroması.', 'en' => 'Bold berry flavour with premium organic açaí.']],
+    ['name' => ['tr' => 'Classic',          'en' => 'Signature Tart'],   'img' => 'urunler/yoji_f_classic.webp',    'labels' => ['sig-tart-gf', 'sig-tart-the-og'], 'desc' => ['tr' => 'Taze, pürüzsüz ve tam kıvamında dengeli.', 'en' => 'Fresh, smooth and perfectly balanced.']],
+    ['name' => ['tr' => 'Choccy',           'en' => 'Choccy'],           'img' => 'urunler/yoji_f_choccy.webp',     'labels' => ['chocolate-gf-vf'],                 'desc' => ['tr' => 'Yoğun çikolata aroması; iddialı ve doyurucu.', 'en' => 'Rich chocolate flavour, bold and indulgent.']],
+    ['name' => ['tr' => 'Çilek',            'en' => 'Strawberry Cream'], 'img' => 'urunler/yoji_f_strawberry.webp', 'labels' => ['strawberry-cream-gf'],             'desc' => ['tr' => 'Gerçek çileklerle hazırlanan kremamsı çilek aroması.', 'en' => 'Creamy strawberry flavour made with real strawberries.']],
+    ['name' => ['tr' => 'Acai',             'en' => 'Açaí'],             'img' => 'urunler/yoji_f_acai.webp',       'labels' => ['acai-gf-vf', 'acai-organic-acai', 'acai-sustainably'], 'desc' => ['tr' => 'Premium organik açaí ile dolu, iddialı orman meyvesi aroması.', 'en' => 'Bold berry flavour with premium organic açaí.']],
 ];
 
 /* 2) SEASONAL */
@@ -69,46 +69,46 @@ $yj_groups = [
 ];
 $yj_toppings = [
     // Çıtır
-    ['g' => 'crunch', 'img' => 'urunler/topping_granola_keten.png', 'name' => ['tr' => 'Granola (Ballı Keten Tohumlu)', 'en' => 'Honey & Flaxseed Granola']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_granola_kakao.png', 'name' => ['tr' => 'Kakaolu Granola', 'en' => 'Cocoa Granola']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_ceviz.png', 'name' => ['tr' => 'Ceviz', 'en' => 'Walnuts']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_chia.png', 'name' => ['tr' => 'Chia Tohumu', 'en' => 'Chia Seeds']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_lotus.png', 'name' => ['tr' => 'Lotus Bisküvi Kırıntıları', 'en' => 'Lotus Crumble']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_file_fistik.png', 'name' => ['tr' => 'Yer Fıstığı', 'en' => 'Sliced Peanuts']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_krep.png', 'name' => ['tr' => 'Çıtır Krep', 'en' => 'Crepe Crunch']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_hcevizi.png', 'name' => ['tr' => 'Hindistan Cevizi', 'en' => 'Coconut']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_pirinc.png', 'name' => ['tr' => 'Pirinç Patlağı', 'en' => 'Puffed Rice']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_granola_keten.webp', 'name' => ['tr' => 'Granola (Ballı Keten Tohumlu)', 'en' => 'Honey & Flaxseed Granola']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_granola_kakao.webp', 'name' => ['tr' => 'Kakaolu Granola', 'en' => 'Cocoa Granola']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_ceviz.webp', 'name' => ['tr' => 'Ceviz', 'en' => 'Walnuts']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_chia.webp', 'name' => ['tr' => 'Chia Tohumu', 'en' => 'Chia Seeds']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_lotus.webp', 'name' => ['tr' => 'Lotus Bisküvi Kırıntıları', 'en' => 'Lotus Crumble']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_file_fistik.webp', 'name' => ['tr' => 'Yer Fıstığı', 'en' => 'Sliced Peanuts']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_krep.webp', 'name' => ['tr' => 'Çıtır Krep', 'en' => 'Crepe Crunch']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_hcevizi.webp', 'name' => ['tr' => 'Hindistan Cevizi', 'en' => 'Coconut']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_pirinc.webp', 'name' => ['tr' => 'Pirinç Patlağı', 'en' => 'Puffed Rice']],
     // Tatlı
-    ['g' => 'sweet', 'img' => 'urunler/topping_mini_mm.png', 'name' => ['tr' => 'Mini M&M’s', 'en' => 'Mini M&M’s']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_damlacikolata.png', 'name' => ['tr' => 'Damla Çikolata', 'en' => 'Chocolate Chips']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_pastas.png', 'name' => ['tr' => 'Renkli Şekerlemeler', 'en' => 'Sprinkles']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_brownie.png', 'name' => ['tr' => 'Brownie', 'en' => 'Brownie']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_cookie.png', 'name' => ['tr' => 'Cookie Dough', 'en' => 'Cookie Dough']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_cicibebe.png', 'name' => ['tr' => 'Cici Bebe Bisküvisi', 'en' => 'Cici Bebe Biscuit']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_dubai.png', 'name' => ['tr' => 'Dubai Çikolatası', 'en' => 'Dubai Chocolate']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_jelibon.png', 'name' => ['tr' => 'Jelibon', 'en' => 'Gummy Candy']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_rulokat.png', 'name' => ['tr' => 'Rulokat', 'en' => 'Rulokat']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_mini_mm.webp', 'name' => ['tr' => 'Mini M&M’s', 'en' => 'Mini M&M’s']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_damlacikolata.webp', 'name' => ['tr' => 'Damla Çikolata', 'en' => 'Chocolate Chips']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_pastas.webp', 'name' => ['tr' => 'Renkli Şekerlemeler', 'en' => 'Sprinkles']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_brownie.webp', 'name' => ['tr' => 'Brownie', 'en' => 'Brownie']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_cookie.webp', 'name' => ['tr' => 'Cookie Dough', 'en' => 'Cookie Dough']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_cicibebe.webp', 'name' => ['tr' => 'Cici Bebe Bisküvisi', 'en' => 'Cici Bebe Biscuit']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_dubai.webp', 'name' => ['tr' => 'Dubai Çikolatası', 'en' => 'Dubai Chocolate']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_jelibon.webp', 'name' => ['tr' => 'Jelibon', 'en' => 'Gummy Candy']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_rulokat.webp', 'name' => ['tr' => 'Rulokat', 'en' => 'Rulokat']],
 ];
 
 /* FRUITS segmenti */
 $yj_fruits = [
-    ['g' => 'fruit', 'img' => 'urunler/fruit_cilek.png', 'name' => ['tr' => 'Çilek', 'en' => 'Strawberry']],
-    ['g' => 'fruit', 'img' => 'urunler/fruit_muz.png', 'name' => ['tr' => 'Muz', 'en' => 'Banana']],
-    ['g' => 'fruit', 'img' => 'urunler/fruit_yabanmersini.png', 'name' => ['tr' => 'Yaban Mersini', 'en' => 'Blueberry']],
-    ['g' => 'fruit', 'img' => 'urunler/fruit_ananas.png', 'name' => ['tr' => 'Ananas', 'en' => 'Pineapple']],
-    ['g' => 'fruit', 'img' => 'urunler/fruit_mango.png', 'name' => ['tr' => 'Mango', 'en' => 'Mango']],
+    ['g' => 'fruit', 'img' => 'urunler/fruit_cilek.webp', 'name' => ['tr' => 'Çilek', 'en' => 'Strawberry']],
+    ['g' => 'fruit', 'img' => 'urunler/fruit_muz.webp', 'name' => ['tr' => 'Muz', 'en' => 'Banana']],
+    ['g' => 'fruit', 'img' => 'urunler/fruit_yabanmersini.webp', 'name' => ['tr' => 'Yaban Mersini', 'en' => 'Blueberry']],
+    ['g' => 'fruit', 'img' => 'urunler/fruit_ananas.webp', 'name' => ['tr' => 'Ananas', 'en' => 'Pineapple']],
+    ['g' => 'fruit', 'img' => 'urunler/fruit_mango.webp', 'name' => ['tr' => 'Mango', 'en' => 'Mango']],
 ];
 $yj_sauces = [
-    ['g' => 'sauce', 'img' => 'urunler/sauce_nutella.png', 'color' => '#74391f', 'name' => ['tr' => 'Nutella',            'en' => 'Nutella']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_yerfistigi.png', 'color' => '#d89b50', 'name' => ['tr' => 'Yer Fıstığı Ezmesi', 'en' => 'Peanut Butter']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_sutluc.png', 'color' => '#71391f', 'name' => ['tr' => 'Sütlü Çikolata',     'en' => 'Milk Chocolate']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_beyazc.png', 'color' => '#f3e3bd', 'name' => ['tr' => 'Beyaz Çikolata',     'en' => 'White Chocolate']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_cilek.png', 'color' => '#d7192b', 'name' => ['tr' => 'Çilek Sos',          'en' => 'Strawberry']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_karamel.png', 'color' => '#c66b18', 'name' => ['tr' => 'Karamel',            'en' => 'Caramel']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_bueno.png', 'color' => '#b98268', 'name' => ['tr' => 'Bueno Çikolata',     'en' => 'Bueno Chocolate']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_ruby.png', 'color' => '#e84f87', 'name' => ['tr' => 'Ruby Çikolata',      'en' => 'Ruby Chocolate']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_frambuaz.png', 'color' => '#8c102b', 'name' => ['tr' => 'Frambuaz Çikolata',  'en' => 'Raspberry Chocolate']],
-    ['g' => 'sauce', 'img' => 'urunler/sauce_antep.png', 'color' => '#a5a11b', 'name' => ['tr' => 'Antep Fıstıklı Sos', 'en' => 'Pistachio']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_nutella.webp', 'color' => '#74391f', 'name' => ['tr' => 'Nutella',            'en' => 'Nutella']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_yerfistigi.webp', 'color' => '#d89b50', 'name' => ['tr' => 'Yer Fıstığı Ezmesi', 'en' => 'Peanut Butter']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_sutluc.webp', 'color' => '#71391f', 'name' => ['tr' => 'Sütlü Çikolata',     'en' => 'Milk Chocolate']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_beyazc.webp', 'color' => '#f3e3bd', 'name' => ['tr' => 'Beyaz Çikolata',     'en' => 'White Chocolate']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_cilek.webp', 'color' => '#d7192b', 'name' => ['tr' => 'Çilek Sos',          'en' => 'Strawberry']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_karamel.webp', 'color' => '#c66b18', 'name' => ['tr' => 'Karamel',            'en' => 'Caramel']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_bueno.webp', 'color' => '#b98268', 'name' => ['tr' => 'Bueno Çikolata',     'en' => 'Bueno Chocolate']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_ruby.webp', 'color' => '#e84f87', 'name' => ['tr' => 'Ruby Çikolata',      'en' => 'Ruby Chocolate']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_frambuaz.webp', 'color' => '#8c102b', 'name' => ['tr' => 'Frambuaz Çikolata',  'en' => 'Raspberry Chocolate']],
+    ['g' => 'sauce', 'img' => 'urunler/sauce_antep.webp', 'color' => '#a5a11b', 'name' => ['tr' => 'Antep Fıstıklı Sos', 'en' => 'Pistachio']],
 ];
 
 /* ---- Görseli sunucuda bulunmayan ürünleri gizle (kırık görsel çıkmasın).

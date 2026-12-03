@@ -70,7 +70,7 @@ include 'header.php';
 				<div  class="swiper-wrapper">
 																		<div class="swiper-slide">
 								<div class="yogurt-preview yogurt-id-1 active-yogurt">
-									<div class="image-yogurt-info" style="background:url(/wp-content/uploads/urunler/yoji_f_classic.png)"></div>
+									<div class="image-yogurt-info" style="background:url(/wp-content/uploads/urunler/yoji_f_classic.webp)"></div>
 									<div class="circle-yogurt-info">
 										<h4 class="circle-yogurt-info-name"><?= yj_h($yj_t(['tr' => 'Klasik', 'en' => 'The Classic'])) ?></h4>
 										<p class="circle-yogurt-info-description"><?= yj_h($yj_t(['tr' => 'Taze, pürüzsüz ve tam kıvamında dengeli.', 'en' => 'Fresh, smooth and perfectly balanced.'])) ?></p>
@@ -80,7 +80,7 @@ include 'header.php';
 													
 													<div class="swiper-slide">
 								<div class="yogurt-preview yogurt-id-3 ">
-									<div class="image-yogurt-info" style="background:url(/wp-content/uploads/urunler/yoji_f_choccy.png)"></div>
+									<div class="image-yogurt-info" style="background:url(/wp-content/uploads/urunler/yoji_f_choccy.webp)"></div>
 									<div class="circle-yogurt-info">
 										<h4 class="circle-yogurt-info-name"><?= yj_h($yj_t(['tr' => 'The Extra', 'en' => 'The Extra'])) ?></h4>
 										<p class="circle-yogurt-info-description"><?= yj_h($yj_t(['tr' => 'Yoğun çikolata aroması; iddialı ve doyurucu.', 'en' => 'Rich chocolate flavour, bold and indulgent.'])) ?></p>
@@ -90,7 +90,7 @@ include 'header.php';
 							
 							<div class="swiper-slide">
 								<div class="yogurt-preview yogurt-id-2 ">
-									<div class="image-yogurt-info" style="background:url(/wp-content/uploads/urunler/yoji_f_acai.png)"></div>
+									<div class="image-yogurt-info" style="background:url(/wp-content/uploads/urunler/yoji_f_acai.webp)"></div>
 									<div class="circle-yogurt-info">
 										<h4 class="circle-yogurt-info-name"><?= yj_h($yj_t(['tr' => 'Açaí', 'en' => 'The Açaí'])) ?></h4>
 										<p class="circle-yogurt-info-description"><?= yj_h($yj_t(['tr' => 'Premium organik açaí ile dolu, iddialı orman meyvesi aroması.', 'en' => 'Bold berry flavour with premium organic açaí.'])) ?></p>

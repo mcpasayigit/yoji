@@ -8690,7 +8690,6 @@ body.page-id-3079 .wrapper.content-page {
   display: none !important;
 }
 
-
 body.page-campaign .wpcf7-not-valid-tip {
   display: block !important;
 }
@@ -8839,7 +8838,6 @@ body.page-campaign form.already-voted-error .cf7mls-btns.cf7mls-btns-last-step {
 	margin-top: 114px; 
 	margin-bottom: 24px;
 }
-
 
 /* Responsive */
 @media (max-width: 1200px) {
@@ -9312,7 +9310,6 @@ body.glightbox-open {
 	}
 }
 
-
 /* === Revize 1110: GENEL heading efekti — eski kalın renk vuruşu yerine ince alt çizgi === */
 .underlined:after {
   height: 12% !important;
@@ -9363,9 +9360,7 @@ body.glightbox-open {
 /* Revize 1110 · Contact formu arka plan desenini kaldır */
 .contact-form-box{background:none !important;height:auto !important;width:auto !important;max-width:760px;margin:0 auto;padding:8px 0}
 /* Revize 1110 · Our Story ufak mesaj zarf arka planı (saydam) */
-.yj-story-note{position:relative}
-.yj-story-note::before{content:"";position:absolute;inset:0;background:url(/wp-content/uploads/revize/story-envelope.png) center/contain no-repeat;opacity:.13;z-index:0;pointer-events:none}
-.yj-story-note .wrapper{position:relative;z-index:1}
+
 /* Revize 1110 · Location arka plan renk kümelerini kaldır (yollar banner'da) */
 .venues-section{background:#fff7ef !important}
 
@@ -9614,22 +9609,6 @@ div.sub-intro { background: none !important; }
 @media (max-width: 980px) { .heart-section .heart-box { width: 80%; padding: 70px 0; } }
 
 /* --- HİKAYEMİZ: zarf büyüsün, kalpten uzaklaşsın, yazı ortada dursun --- */
-.yj-story-note {
-  margin-top: clamp(56px, 8vw, 140px);
-  display: flex;
-  align-items: center;
-  min-height: 0;
-  padding: clamp(40px, 4.5vw, 80px) 0;
-}
-.yj-story-note::before { inset: -6% -3% !important; opacity: .2 !important; }
-.yj-story-note .wrapper { width: 100%; }
-.yj-story-note .sub-intro p {
-  max-width: 46ch;
-  margin: 0 auto;
-  text-align: center;
-  font-size: clamp(16px, 1.2vw, 20px);
-  line-height: 1.7;
-}
 
 /* --- İLETİŞİM: kutular daha az dikdörtgen + butonlar hizalı --- */
 .contact-section .link-box-yoji { align-items: stretch; }
@@ -9648,7 +9627,6 @@ div.sub-intro { background: none !important; }
 /* (Revize 1125: çerçeve artık görsellerin içinde, CSS polaroid katmanı kaldırıldı) */
 
 /* zarf bölümünün altındaki fazla boşluk toparlandı */
-.yj-story-note { padding-bottom: clamp(20px, 2vw, 40px); }
 
 /* --- İLETİŞİM: kutu başlıkları fotoğrafın üstünde okunsun ---
    Önceki koyu bant diğer sayfalara göre yabancı duruyordu; onun yerine
@@ -9691,50 +9669,10 @@ div.sub-intro { background: none !important; }
    bu yüzden mektup kartıyla örtüşmüyordu. Zarfı yazının kutusuna taşıyıp
    (görselin kendi 1400x467 oranıyla) yazıyı kartın içine konumlandırıyoruz.
    Kart görselde x %19-89, y %20-96 arasında; mühür sol üstte kalıyor. */
-.yj-story-note::before { display: none !important; }
-.yj-story-note .sub-intro {
-  position: relative;
-  width: min(1340px, 96vw);
-  margin: 0 auto;
-  aspect-ratio: 1400 / 467;
-  padding: 0 !important;
-}
-.yj-story-note .sub-intro::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: url(/wp-content/uploads/revize/story-envelope.png) center / contain no-repeat;
-  opacity: .34;
-  z-index: 0;
-}
-.yj-story-note .sub-intro p {
-  position: absolute;
-  left: 23%; right: 13%;
-  top: 32%; bottom: 8%;
-  z-index: 1;
-  margin: 0 !important;
-  max-width: none !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-size: clamp(11px, 1.22vw, 19px) !important;
-  line-height: 1.5 !important;
-}
 
 /* dar ekranda 3:1 kutu çok basıklaşıyor: zarf arka plana düşsün, yazı aksın */
 @media (max-width: 900px) {
-  .yj-story-note .sub-intro {
-    aspect-ratio: auto;
-    padding: 44px 26px !important;
-  }
-  .yj-story-note .sub-intro::before { opacity: .22; background-size: cover; border-radius: 18px; }
-  .yj-story-note .sub-intro p {
-    position: static;
-    display: block;
-    font-size: 16px !important;
-    line-height: 1.65 !important;
-  }
+
 }
 
 /* başlık altı çizgisi harflerin kuyruğundan geçip üstü-çizili gibi duruyordu */
