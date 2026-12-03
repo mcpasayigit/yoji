@@ -60,3 +60,11 @@ footer.yj-footer{--card:clamp(340px,26vw,520px);--ink:#182844;--cream:#fdf4ec;--
 @media(max-width:520px){
 .yj-footer__cols{grid-template-columns:1fr;gap:28px}
 .yj-footer__meta{flex-direction:column;align-items:flex-start;gap:20px}}
+
+/* REVİZE 1125 · önizleme2: logo footer'a geri geldi */
+.yj-footer__logo{display:inline-block;margin:0 0 clamp(16px,2vw,30px)}
+.yj-footer__logo img{display:block;width:clamp(118px,11vw,186px);height:auto}
+@media (max-width:900px){
+  .yj-footer__logo{margin-bottom:18px}
+  .yj-footer__logo img{width:140px}
+}

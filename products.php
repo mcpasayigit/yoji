@@ -9,7 +9,7 @@ include 'header.php';
 
 /* ---- Ayarlar -------------------------------------------------------------- */
 $yj_up           = 'https://yoji.com.tr/wp-content/uploads/';   // ürün görselleri klasörü
-$yj_theme        = '/wp-content/themes/yochi';                  // tema klasörü (Swiper yedeği için)
+$yj_theme        = '/wp-content/themes/yoji';                  // tema klasörü (Swiper yedeği için)
 $yj_default_lang = 'tr';                                        // varsayılan dil: 'tr' veya 'en'
 
 /* ---- HTML kaçış yardımcısı (WordPress gerekmez) --------------------------- */
@@ -40,23 +40,18 @@ $yj_t = function ($v) use ($yj_lang) {
  *    labels: tema CSS'indeki ikon sınıfı (string) ya da ['img' => 'yol'] (görsel ikon)
  * ------------------------------------------------------------------------- */
 $yj_og = [
-    ['name' => ['tr' => 'Signature Tart',      'en' => 'Signature Tart'],   'img' => 'urunler/yoji_f_signature.png',  'labels' => ['sig-tart-gf', 'sig-tart-the-og'], 'desc' => ['tr' => 'Taze, pürüzsüz ve tam kıvamında dengeli.', 'en' => 'Fresh, smooth and perfectly balanced.']],
-    ['name' => ['tr' => 'Klasik Vanilya', 'en' => 'Classic Vanilla'],  'img' => 'urunler/yoji_f_vanilla.png',    'labels' => ['vanilla-gf'],                      'desc' => ['tr' => 'Hafif, pürüzsüz ve zamansız.', 'en' => 'Light, smooth and timeless.']],
-    ['name' => ['tr' => 'Çikolata',       'en' => 'Choccy'],           'img' => 'urunler/yoji_f_choccy.png',     'labels' => ['chocolate-gf-vf'],                 'desc' => ['tr' => 'Yoğun çikolata aroması; iddialı ve doyurucu.', 'en' => 'Rich chocolate flavour, bold and indulgent.']],
-    ['name' => ['tr' => 'Çilekli Krema',  'en' => 'Strawberry Cream'], 'img' => 'urunler/yoji_f_strawberry.png', 'labels' => ['strawberry-cream-gf'],             'desc' => ['tr' => 'Gerçek çileklerle hazırlanan kremamsı çilek aroması.', 'en' => 'Creamy strawberry flavour made with real strawberries.']],
-    ['name' => ['tr' => 'Açaí',           'en' => 'Açaí'],             'img' => 'urunler/yoji_f_acai.png',       'labels' => ['acai-gf-vf', 'acai-organic-acai', 'acai-sustainably'], 'desc' => ['tr' => 'Premium organik açaí ile dolu, iddialı orman meyvesi aroması.', 'en' => 'Bold berry flavour with premium organic açaí.']],
+    ['name' => ['tr' => 'Classic',          'en' => 'Signature Tart'],   'img' => 'urunler/yoji_f_classic.png',    'labels' => ['sig-tart-gf', 'sig-tart-the-og'], 'desc' => ['tr' => 'Taze, pürüzsüz ve tam kıvamında dengeli.', 'en' => 'Fresh, smooth and perfectly balanced.']],
+    ['name' => ['tr' => 'Choccy',           'en' => 'Choccy'],           'img' => 'urunler/yoji_f_choccy.png',     'labels' => ['chocolate-gf-vf'],                 'desc' => ['tr' => 'Yoğun çikolata aroması; iddialı ve doyurucu.', 'en' => 'Rich chocolate flavour, bold and indulgent.']],
+    ['name' => ['tr' => 'Çilek',            'en' => 'Strawberry Cream'], 'img' => 'urunler/yoji_f_strawberry.png', 'labels' => ['strawberry-cream-gf'],             'desc' => ['tr' => 'Gerçek çileklerle hazırlanan kremamsı çilek aroması.', 'en' => 'Creamy strawberry flavour made with real strawberries.']],
+    ['name' => ['tr' => 'Acai',             'en' => 'Açaí'],             'img' => 'urunler/yoji_f_acai.png',       'labels' => ['acai-gf-vf', 'acai-organic-acai', 'acai-sustainably'], 'desc' => ['tr' => 'Premium organik açaí ile dolu, iddialı orman meyvesi aroması.', 'en' => 'Bold berry flavour with premium organic açaí.']],
 ];
 
 /* 2) SEASONAL */
-$yj_seasonal = [
-    ['name' => 'Cookies and Cream', 'img' => '2025/06/yo-chi-cookies-and-cream.png', 'labels' => ['cookies-cream-contains-gluten'], 'desc' => 'Indulgent and scrumptious'],
-    ['name' => 'Coconut',           'img' => '2025/06/yo-chi-coconut.png',           'labels' => ['coconut-gf-vf'],                  'desc' => 'Vegan, made with coconut cream'],
-    ['name' => 'Matcha',            'img' => '2025/06/yo-chi-matcha.png',            'labels' => ['matcha-gf'],                      'desc' => 'A natural antioxidant, made with Japanese Matcha'],
-    ['name' => 'Mango',             'img' => '2025/06/yo-chi-mango.png',             'labels' => ['mango-gf'],                       'desc' => 'Always sweet and always juicy, made with real mangoes'],
-    ['name' => 'Cinnamon Banana',   'img' => '2025/06/yo-chi-cinnamon-banana.png',   'labels' => ['cinnamon-banana-gf-vf'],          'desc' => 'All the banana goodness you love, with a little cinnamon sparkle on top'],
-];
+$yj_seasonal = [];   // Yo-Ji'de mevsimsel ürün yok
 
-/* 3) LIMITED TIME ONLY  (bölümü kaldırmak için diziyi boş bırakın: $yj_lto = [];) */
+
+/* 3) LIMITED TIME ONLY  (bölümü kaldırmak için diziyi boş bırakın: $yj_lto = [];        // Sınırlı süreli ürün yok
+) */
 $yj_lto = [
     ['name' => 'Coconut Raspberry', 'img' => '2026/08/Coconut-Raspberry.png', 'labels' => [['img' => '2026/08/CR_2.png'], ['img' => '2026/08/CR_1.png']], 'desc' => 'Sweet raspberry meets creamy coconut. Combine with Choccy for our LTO Tokyo Lamington Swirl'],
 ];
@@ -74,23 +69,23 @@ $yj_groups = [
 ];
 $yj_toppings = [
     // Çıtır
-    ['g' => 'crunch', 'img' => 'urunler/topping_granola_keten.png', 'name' => ['tr' => 'Granola (Ballı Keten)', 'en' => 'Honey & Flaxseed Granola']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_granola_kakao.png', 'name' => ['tr' => 'Granola (Kakaolu)', 'en' => 'Cocoa Granola']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_granola_keten.png', 'name' => ['tr' => 'Granola (Ballı Keten Tohumlu)', 'en' => 'Honey & Flaxseed Granola']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_granola_kakao.png', 'name' => ['tr' => 'Kakaolu Granola', 'en' => 'Cocoa Granola']],
     ['g' => 'crunch', 'img' => 'urunler/topping_ceviz.png', 'name' => ['tr' => 'Ceviz', 'en' => 'Walnuts']],
     ['g' => 'crunch', 'img' => 'urunler/topping_chia.png', 'name' => ['tr' => 'Chia Tohumu', 'en' => 'Chia Seeds']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_lotus.png', 'name' => ['tr' => 'Lotus Crumble', 'en' => 'Lotus Crumble']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_file_fistik.png', 'name' => ['tr' => 'File Yer Fıstığı', 'en' => 'Sliced Peanuts']],
-    ['g' => 'crunch', 'img' => 'urunler/topping_krep.png', 'name' => ['tr' => 'Krep Kırığı', 'en' => 'Crepe Crunch']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_lotus.png', 'name' => ['tr' => 'Lotus Bisküvi Kırıntıları', 'en' => 'Lotus Crumble']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_file_fistik.png', 'name' => ['tr' => 'Yer Fıstığı', 'en' => 'Sliced Peanuts']],
+    ['g' => 'crunch', 'img' => 'urunler/topping_krep.png', 'name' => ['tr' => 'Çıtır Krep', 'en' => 'Crepe Crunch']],
     ['g' => 'crunch', 'img' => 'urunler/topping_hcevizi.png', 'name' => ['tr' => 'Hindistan Cevizi', 'en' => 'Coconut']],
     ['g' => 'crunch', 'img' => 'urunler/topping_pirinc.png', 'name' => ['tr' => 'Pirinç Patlağı', 'en' => 'Puffed Rice']],
     // Tatlı
-    ['g' => 'sweet', 'img' => 'urunler/topping_mini_mm.png', 'name' => ['tr' => 'Mini M&M', 'en' => 'Mini M&M\'s']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_mini_mm.png', 'name' => ['tr' => 'Mini M&M’s', 'en' => 'Mini M&M’s']],
     ['g' => 'sweet', 'img' => 'urunler/topping_damlacikolata.png', 'name' => ['tr' => 'Damla Çikolata', 'en' => 'Chocolate Chips']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_pastas.png', 'name' => ['tr' => 'Pasta Süsü', 'en' => 'Sprinkles']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_pastas.png', 'name' => ['tr' => 'Renkli Şekerlemeler', 'en' => 'Sprinkles']],
     ['g' => 'sweet', 'img' => 'urunler/topping_brownie.png', 'name' => ['tr' => 'Brownie', 'en' => 'Brownie']],
     ['g' => 'sweet', 'img' => 'urunler/topping_cookie.png', 'name' => ['tr' => 'Cookie Dough', 'en' => 'Cookie Dough']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_cicibebe.png', 'name' => ['tr' => 'Cici Bebe', 'en' => 'Cici Bebe']],
-    ['g' => 'sweet', 'img' => 'urunler/topping_dubai.png', 'name' => ['tr' => 'Dubai Çikolata', 'en' => 'Dubai Chocolate']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_cicibebe.png', 'name' => ['tr' => 'Cici Bebe Bisküvisi', 'en' => 'Cici Bebe Biscuit']],
+    ['g' => 'sweet', 'img' => 'urunler/topping_dubai.png', 'name' => ['tr' => 'Dubai Çikolatası', 'en' => 'Dubai Chocolate']],
     ['g' => 'sweet', 'img' => 'urunler/topping_jelibon.png', 'name' => ['tr' => 'Jelibon', 'en' => 'Gummy Candy']],
     ['g' => 'sweet', 'img' => 'urunler/topping_rulokat.png', 'name' => ['tr' => 'Rulokat', 'en' => 'Rulokat']],
 ];
@@ -130,25 +125,26 @@ foreach (['yj_og', 'yj_seasonal', 'yj_lto', 'yj_toppings', 'yj_fruits', 'yj_sauc
 
 /* Topping ve sos önizlemelerinde, seçili ürünün adı altında gösterilen kısa açıklamalar. */
 $yj_item_descriptions = [
-    'fruit:Honey & Flaxseed Granola' => ['tr' => '', 'en' => 'Crunchy oats and flaxseed providing fibre and plant-based omega-3s.'],
-    'sauce:Honey & Flaxseed Granola' => ['tr' => '', 'en' => 'Crunchy oats and flaxseed providing fibre and plant-based omega-3s.'],
-    'Cocoa Granola'        => ['tr' => '', 'en' => 'A crunchy cocoa granola combining whole grains with rich chocolate flavour.'],
-    'Walnuts'        => ['tr' => '', 'en' => 'Naturally rich in plant-based omega-3s, healthy fats and antioxidants.'],
-    'Mini M&M’s'        => ['tr' => '', 'en' => 'Colourful milk chocolate pieces adding a playful crunch and sweetness.'],
-    'Chocolate Chips'        => ['tr' => '', 'en' => 'Rich chocolate pieces that add a smooth, cocoa-forward finish.'],
-    'Chia Seeds'        => ['tr' => '', 'en' => 'Naturally rich in fibre, plant-based omega-3s and essential minerals.'],
-    'Lotus Crumble'        => ['tr' => '', 'en' => 'Caramelised biscuit crumble bringing warm spice, sweetness and crunch.'],
-    'Sprinkles'        => ['tr' => '', 'en' => 'A colourful finishing touch that adds sweetness, texture and a little fun.'],
-    'Sliced Peanuts'        => ['tr' => '', 'en' => 'A crunchy source of plant-based protein, healthy fats and vitamin E.'],
-    'Brownie'        => ['tr' => '', 'en' => 'Soft, rich chocolate brownie pieces for a deeper cocoa flavour and indulgent texture.'],
-    'Cookie Dough'        => ['tr' => '', 'en' => 'Soft cookie dough bites with chocolate pieces for a creamy, chewy finish.'],
-    'Crepe Crunch'        => ['tr' => '', 'en' => 'Light, crispy crepe pieces adding delicate crunch to every spoonful.'],
-    'Cici Bebe Biscuit'        => ['tr' => '', 'en' => 'Classic biscuit pieces adding a familiar, lightly sweet and crunchy texture.'],
-    'Dubai Chocolate'        => ['tr' => '', 'en' => 'Chocolate, pistachio and crispy pastry notes combined in one rich, crunchy topping.'],
-    'Gummy Candy'        => ['tr' => '', 'en' => 'Fruity, chewy sweets that bring bright colour and playful texture.'],
-    'Rulokat'        => ['tr' => '', 'en' => 'Crisp rolled wafer pieces with chocolate for a light, layered crunch.'],
-    'Coconut'        => ['tr' => '', 'en' => 'Naturally rich in manganese and adds a light tropical flavour and texture.'],
-    'Puffed Rice'        => ['tr' => '', 'en' => 'Light and crispy puffed rice that adds crunch without weighing down the bowl.'],
+    'fruit:Honey & Flaxseed Granola' => ['tr' => 'Lif ve bitkisel kaynaklı omega-3 sağlayan çıtır yulaf ve keten tohumu karışımı.', 'en' => 'Crunchy oats and flaxseed providing fibre and plant-based omega-3s.'],
+    'sauce:Honey & Flaxseed Granola' => ['tr' => 'Lif ve bitkisel kaynaklı omega-3 sağlayan çıtır yulaf ve keten tohumu karışımı.', 'en' => 'Crunchy oats and flaxseed providing fibre and plant-based omega-3s.'],
+    'Honey & Flaxseed Granola' => ['tr' => 'Lif ve bitkisel kaynaklı omega-3 sağlayan çıtır yulaf ve keten tohumu karışımı.', 'en' => 'Crunchy oats and flaxseed providing fibre and plant-based omega-3s.'],
+    'Cocoa Granola'        => ['tr' => 'Tam tahılları yoğun çikolata lezzetiyle buluşturan çıtır kakaolu granola.', 'en' => 'A crunchy cocoa granola combining whole grains with rich chocolate flavour.'],
+    'Walnuts'        => ['tr' => 'Bitkisel kaynaklı omega-3, sağlıklı yağlar ve antioksidanlar açısından doğal olarak zengin.', 'en' => 'Naturally rich in plant-based omega-3s, healthy fats and antioxidants.'],
+    'Mini M&M’s'        => ['tr' => 'Her kaşığa eğlenceli bir çıtırlık ve tatlılık katan rengârenk sütlü çikolata parçaları.', 'en' => 'Colourful milk chocolate pieces adding a playful crunch and sweetness.'],
+    'Chocolate Chips'        => ['tr' => 'Yoğun kakao aroması ve yumuşak dokusuyla lezzeti tamamlayan çikolata parçaları.', 'en' => 'Rich chocolate pieces that add a smooth, cocoa-forward finish.'],
+    'Chia Seeds'        => ['tr' => 'Lif, bitkisel kaynaklı omega-3 ve temel mineraller açısından doğal olarak zengin.', 'en' => 'Naturally rich in fibre, plant-based omega-3s and essential minerals.'],
+    'Lotus Crumble'        => ['tr' => 'Hafif baharatlı aroması, tatlılığı ve çıtır dokusuyla karamelize bisküvi parçaları.', 'en' => 'Caramelised biscuit crumble bringing warm spice, sweetness and crunch.'],
+    'Sprinkles'        => ['tr' => 'Kasene tatlılık, farklı bir doku ve biraz eğlence katan rengârenk bir son dokunuş.', 'en' => 'A colourful finishing touch that adds sweetness, texture and a little fun.'],
+    'Sliced Peanuts'        => ['tr' => 'Bitkisel protein, sağlıklı yağlar ve E vitamini içeren çıtır bir lezzet.', 'en' => 'A crunchy source of plant-based protein, healthy fats and vitamin E.'],
+    'Brownie'        => ['tr' => 'Yoğun kakao lezzeti ve yumuşak dokusuyla çikolata keyfini artıran brownie parçaları.', 'en' => 'Soft, rich chocolate brownie pieces for a deeper cocoa flavour and indulgent texture.'],
+    'Cookie Dough'        => ['tr' => 'Çikolata parçalarıyla zenginleştirilmiş, kremsi ve yumuşak dokulu kurabiye hamuru.', 'en' => 'Soft cookie dough bites with chocolate pieces for a creamy, chewy finish.'],
+    'Crepe Crunch'        => ['tr' => 'Her kaşığa hafif ve narin bir çıtırlık katan ince krep parçaları.', 'en' => 'Light, crispy crepe pieces adding delicate crunch to every spoonful.'],
+    'Cici Bebe Biscuit'        => ['tr' => 'Tanıdık lezzeti, hafif tatlılığı ve çıtır dokusuyla klasik bisküvi parçaları.', 'en' => 'Classic biscuit pieces adding a familiar, lightly sweet and crunchy texture.'],
+    'Dubai Chocolate'        => ['tr' => 'Çikolata, Antep fıstığı ve çıtır kadayıfı yoğun bir lezzette buluşturan topping.', 'en' => 'Chocolate, pistachio and crispy pastry notes combined in one rich, crunchy topping.'],
+    'Gummy Candy'        => ['tr' => 'Meyve aromaları, canlı renkleri ve yumuşak dokusuyla kasene eğlence katan şekerlemeler.', 'en' => 'Fruity, chewy sweets that bring bright colour and playful texture.'],
+    'Rulokat'        => ['tr' => 'Çikolata lezzetiyle buluşan, hafif ve kat kat çıtır gofret parçaları.', 'en' => 'Crisp rolled wafer pieces with chocolate for a light, layered crunch.'],
+    'Coconut'        => ['tr' => 'Manganez açısından doğal olarak zengin, hafif tropikal aroması ve kendine özgü dokusuyla kaseni tamamlayan bir lezzet.', 'en' => 'Naturally rich in manganese and adds a light tropical flavour and texture.'],
+    'Puffed Rice'        => ['tr' => 'Kaseni ağırlaştırmadan hafif ve çıtır bir doku katan pirinç patlakları.', 'en' => 'Light and crispy puffed rice that adds crunch without weighing down the bowl.'],
 ];
 
 /* ---------------------------------------------------------------------------
@@ -219,6 +215,7 @@ $yj_slider = function ($items, $section_class, $anchor, $title, $text) use ($yj_
                                     <?php else: ?>
                                         <span class="yj-ph" aria-hidden="true" style="--ph:<?= yj_h($g['color']) ?>"></span>
                                     <?php endif; ?>
+                                    <span class="yj-top-name" aria-hidden="true"><?= yj_h($name) ?></span>
                                 </div>
                             <?php endforeach; ?>
                         </div>
@@ -448,6 +445,56 @@ $yj_sauce_strip = function ($items) use ($yj_up, $yj_t, $yj_lang) { ?>
         .yogurt-section.toppings-section .yj-topping-preview .circle-yogurt-info-name { margin-bottom: 10px; }
     }
 
+    /* REVİZE 1125 · mobilde topping'ler tek tek görünsün (büyük önizleme yerine ızgara) */
+    .yj-top-name { display: none; }
+    @media (max-width: 859px) {
+        .yogurt-section.toppings-section .yj-topping-details { display: none !important; }
+        .yogurt-section.toppings-section .toppings-slider .swiper-pagination,
+        .yogurt-section.toppings-section .toppings-slider .toppings-next,
+        .yogurt-section.toppings-section .toppings-slider .toppings-prev { display: none !important; }
+        .yogurt-section.toppings-section .toppings-slider {
+            padding-bottom: 0;
+            overflow: visible;
+        }
+        .yogurt-section.toppings-section .toppings-slider .swiper-wrapper {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 12px;
+            row-gap: 26px;
+            align-items: start;
+            transform: none !important;
+            width: 100% !important;
+            height: auto !important;
+        }
+        .yogurt-section.toppings-section .toppings-slider .row-yogurt.swiper-slide {
+            width: auto !important;
+            height: auto !important;
+            margin: 0 !important;
+            padding: 0;
+            gap: 10px;
+            justify-content: flex-start;
+        }
+        .yogurt-section.toppings-section .toppings-slider .row-yogurt.swiper-slide > img,
+        .yogurt-section.toppings-section .toppings-slider .row-yogurt.swiper-slide > .yj-ph {
+            width: 100%;
+            max-width: 146px;
+            transform: none !important;
+            opacity: 1 !important;
+        }
+        .yj-top-name {
+            display: block;
+            color: #36332e;
+            font-size: 15px;
+            line-height: 1.25;
+            letter-spacing: -0.01em;
+            text-align: center;
+        }
+    }
+    @media (max-width: 400px) {
+        .yogurt-section.toppings-section .toppings-slider .swiper-wrapper { column-gap: 8px; row-gap: 20px; }
+        .yj-top-name { font-size: 14px; }
+    }
+
     /* Sauces: title and short intro at top, all ten sauces in one desktop row. */
     .yj-sauces-strip-section {
         padding: clamp(72px, 9vw, 138px) 0 48px;
@@ -564,16 +611,16 @@ $yj_sauce_strip = function ($items) use ($yj_up, $yj_t, $yj_lang) { ?>
 
 <?php
 $yj_info = [
-    ['2022/04/product-info-icon-1.png', ['tr' => ['Her Yoji kasesi', 'her gün taze hazırlanır', 'keyifli bir mola için.'], 'en' => ['Every Yoji bowl', 'is made fresh daily', 'for a feel-good break.']]],
-    ['2022/04/product-info-icon-2.png', ['tr' => ['Gerçek meyve ve', 'rengarenk toppingler', 'her kaseyi daha eğlenceli yapar.'], 'en' => ['Real fruit and', 'colorful toppings,', 'make every bowl more fun.']]],
-    ['2022/04/product-info-icon-3.png', ['tr' => ['Çıtır toppinglerden', 'pürüzsüz soslara,', 'seçim senin.'], 'en' => ['From crunchy toppings to', 'smooth sauces,', 'the choice is yours.']]],
-    ['2022/04/product-info-icon-4.png', ['tr' => ['Kaseni istediğin gibi karıştır,', 'ruh haline uyan kaseyi yarat.', ''], 'en' => ['Mix it your way and create a bowl', 'that fits your mood.', '']]],
+    ['2022/04/product-info-icon-1.png', ['tr' => ['Her Yoji kasesi,', 'kendini iyi hissedeceğin', 'bir mola için her gün taze hazırlanır.'], 'en' => ['Every Yoji bowl', 'is made fresh daily', 'for a feel-good break.']]],
+    ['2022/04/product-info-icon-2.png', ['tr' => ['Gerçek meyveler ve', 'rengârenk topping’ler,', 'her kaseyi daha eğlenceli hâle getirir.'], 'en' => ['Real fruit and', 'colorful toppings,', 'make every bowl more fun.']]],
+    ['2022/04/product-info-icon-3.png', ['tr' => ['Çıtır topping’lerden', 'pürüzsüz soslara,', 'seçim tamamen senin.'], 'en' => ['From crunchy toppings to', 'smooth sauces,', 'the choice is yours.']]],
+    ['2022/04/product-info-icon-4.png', ['tr' => ['Dilediğin gibi karıştır,', 'ruh hâline uygun kendi kaseni yarat.', ''], 'en' => ['Mix it your way and create a bowl', 'that fits your mood.', '']]],
 ];
 ?>
 
 
 <!-- ============ FROZEN YOGURT / AÇAÍ ============ -->
-<section style="padding-bottom: 300px !important;" class="yogurt-section ogg-section" id="frozen-yogurt">
+<section style="padding-bottom: clamp(40px, 5vw, 80px) !important;" class="yogurt-section ogg-section" id="frozen-yogurt">
     <div class="wrapper">
         <div class="grid-box row-2">
             <div class="row">
@@ -581,8 +628,8 @@ $yj_info = [
                     <?php if ($yj_lang === 'en'): ?>FROZEN <span class="underlined" data-aos="line-text"><b>YOGURTS</b></span>
                     <?php else: ?>DONDURULMUŞ <span class="underlined" data-aos="line-text"><b>YOĞURT</b></span><?php endif; ?>
                 </h4>
-                <div class="description"><p><?= $yj_t(['tr' => 'Bize özel frozen yogurt lezzetleri,<br>dört mevsim seninle.', 'en' => 'Our signature soft-serve frozen yogurts,<br>available all year round.']) ?></p></div>
-                <div class="grid-box row-3 mobile-slider">
+                <div class="description"><p><?= $yj_t(['tr' => 'Yo-Ji’ye özgü frozen yogurt lezzetleri,<br>dört mevsim seninle.', 'en' => 'Our signature soft-serve frozen yogurts,<br>available all year round.']) ?></p></div>
+                <div class="grid-box row-2 yj-og-grid">
                     <?php foreach ($yj_og as $p) $yj_row($p); ?>
                 </div>
             </div>
@@ -606,7 +653,7 @@ $yj_info = [
                     <span class="underlined" data-aos="line-text"><b>SEASONAL</b></span>
                 </h4>
                 <div class="description"><p>Our seasonal range changes with … yep you guessed it, the seasons, based on the availability of local produce at different times of the year.</p></div>
-                <div class="grid-box row-3 mobile-slider">
+                <div class="grid-box row-2 yj-og-grid">
                     <?php foreach ($yj_seasonal as $p) $yj_row($p); ?>
                 </div>
             </div>
@@ -624,7 +671,7 @@ $yj_info = [
                     Limited Time <span class="underlined" data-aos="line-text"><b>Only</b></span>
                 </h4>
                 <div class="description"><p>Our Limited Time Only flavours are crafted to keep your tastebuds excited! Because who doesn’t love a surprise swirl when you least expect it.</p></div>
-                <div class="grid-box row-3 mobile-slider">
+                <div class="grid-box row-2 yj-og-grid">
                     <?php foreach ($yj_lto as $p) $yj_row($p); ?>
                 </div>
             </div>
@@ -640,14 +687,14 @@ $yj_info = [
 <?php $yj_slider(
     $yj_toppings, 'toppings-block', 'toppings',
     ['tr' => 'TOPPING DÜNYASI', 'en' => 'OUR TOPPINGS'],
-    ['tr' => 'Meyveden çıtıra, çikolatadan tatlıya: kendi kaseni istediğin gibi tamamla.', 'en' => 'Create what makes you happy with our wide range of fruity, crunchy and sweet toppings.']
+    ['tr' => 'Meyveden çıtıra, çikolatadan tatlıya: kendi Yo-Ji’ni istediğin gibi tamamla.', 'en' => 'Create what makes you happy with our wide range of fruity, crunchy and sweet toppings.']
 ); ?>
 
 <!-- ============ FRUITS (statik ızgara, swiper'a dokunmaz) ============ -->
 <section class="yj-fruits-section" id="fruits">
     <div class="wrapper">
         <h4 class="title-text yj-fruits-title"><span class="underlined"><b><?= yj_h($yj_t(['tr' => 'MEYVELER', 'en' => 'FRUITS'])) ?></b></span></h4>
-        <p class="yj-fruits-lead"><?= yj_h($yj_t(['tr' => 'Taze meyvelerle kaseni tazele.', 'en' => 'Top your bowl with fresh, juicy fruit.'])) ?></p>
+        <p class="yj-fruits-lead"><?= yj_h($yj_t(['tr' => 'Taze meyvelerle Yo-Ji’ni tazele.', 'en' => 'Top your bowl with fresh, juicy fruit.'])) ?></p>
         <div class="swiper yj-fruits-slider">
             <div class="swiper-wrapper">
                 <?php foreach ($yj_fruits as $fr): ?>
@@ -690,7 +737,7 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="grid-box row-4">
             <?php foreach ($yj_info as $n => $row):
                 $t = $row[1][isset($row[1][$yj_lang]) ? $yj_lang : 'tr']; ?>
-                <div class="row-icon-text no-animate" data-aos="fade-up" data-aos-delay="<?= 200 * ($n + 1) ?>" data-aos-duration="600" data-aos-once="true">
+                <div class="row-icon-text no-animate" data-aos="zoom-in" data-aos-delay="<?= 200 * ($n + 1) ?>" data-aos-duration="600" data-aos-once="true">
                     <i class="icon" style="background:url(<?= yj_h($yj_up . $row[0]) ?>);"></i>
                     <span>
                         <p><?= yj_h($t[0]) ?></p><br>
@@ -776,8 +823,22 @@ document.addEventListener('DOMContentLoaded', function () {
   function initSliders() {
     if (!window.Swiper) return;
     /* Toppings slider kendi sayfalama ve oklarıyla başlar; Sauces bölümü yatay bir ürün şerididir. */
-    document.querySelectorAll('.toppings-slider').forEach(function (el) {
-      if (el.swiper) return;
+    var TOP_MQ = window.matchMedia('(min-width: 860px)');
+    function syncToppings() {
+      document.querySelectorAll('.toppings-slider').forEach(function (el) {
+        if (!TOP_MQ.matches) {                      /* mobil: ızgara düzeni, Swiper kapalı */
+          if (el.swiper) el.swiper.destroy(true, true);
+          return;
+        }
+        if (el.swiper) return;
+        buildToppings(el);
+      });
+    }
+    if (TOP_MQ.addEventListener) TOP_MQ.addEventListener('change', syncToppings);
+    else if (TOP_MQ.addListener) TOP_MQ.addListener(syncToppings);
+    syncToppings();
+
+    function buildToppings(el) {
       new Swiper(el, {
         slidesPerView: 1.4,
         centeredSlides: true,
@@ -794,7 +855,7 @@ document.addEventListener('DOMContentLoaded', function () {
           1140: { centeredSlides: false, slidesPerView: 3, slidesPerGroup: 3, grid: { rows: 3, fill: 'column' } }
         }
       });
-    });
+    }
   }
 
   function init() { build(); withSwiper(initSliders); }

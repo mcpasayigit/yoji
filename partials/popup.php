@@ -1,16 +1,45 @@
-<?php /* Yo-Ji · Anasayfa açılış popup'ı — her ziyaretçiye, her girişte gösterilir. */ ?>
-<!-- ============================================================
-     YO-JI · Açılış popup'ı (her ziyaretçiye, her girişte)
-     Kullanım: Bu bloğun tamamını footer.php içinde </body>'den
-     hemen ÖNCE yapıştırın. Görseli yükleyin ve YJ_POPUP_IMG yolunu
-     kendi görsel adresinizle değiştirin.
-     ============================================================ -->
+<?php
+/* Yo-Ji · Anasayfa açılış popup'ı — aynı IP'ye günde bir kez gösterilir.
+   İki katman: (1) ziyaretçinin çerezi, (2) sunucuda IP+tarih kaydı.
+   Çerez silinse bile aynı IP aynı gün tekrar görmez. Kayıt klasörü
+   yazılabilir değilse sessizce çerez katmanına düşer. */
+$yj_popup_show = true;
+$yj_today = gmdate('Y-m-d');
+
+if (isset($_COOKIE['yj_popup']) && $_COOKIE['yj_popup'] === $yj_today) {
+    $yj_popup_show = false;
+}
+
+if ($yj_popup_show) {
+    $yj_ip = $_SERVER['HTTP_CF_CONNECTING_IP'] ?? $_SERVER['HTTP_X_FORWARDED_FOR'] ?? $_SERVER['REMOTE_ADDR'] ?? '';
+    if (strpos($yj_ip, ',') !== false) { $yj_ip = trim(explode(',', $yj_ip)[0]); }
+    if ($yj_ip !== '') {
+        $yj_dir = __DIR__ . '/../wp-content/uploads/.popup';
+        if (!is_dir($yj_dir)) { @mkdir($yj_dir, 0755, true); }
+        if (is_dir($yj_dir) && is_writable($yj_dir)) {
+            $yj_file = $yj_dir . '/' . hash('sha256', $yj_ip) . '.txt';
+            if (is_file($yj_file) && trim((string) @file_get_contents($yj_file)) === $yj_today) {
+                $yj_popup_show = false;
+            } else {
+                @file_put_contents($yj_file, $yj_today);
+                if (mt_rand(1, 50) === 1) {   // ara sıra eski kayıtları temizle
+                    foreach ((array) @glob($yj_dir . '/*.txt') as $yj_old) {
+                        if (@filemtime($yj_old) < time() - 172800) { @unlink($yj_old); }
+                    }
+                }
+            }
+        }
+    }
+}
+
+if (!$yj_popup_show) { return; }
+?>
 <div id="yj-popup" class="yj-popup" role="dialog" aria-modal="true" aria-label="Yo-Ji yakında 3 şehirde açılıyor" hidden>
   <div class="yj-popup__backdrop" data-yj-close></div>
   <div class="yj-popup__box">
     <button type="button" class="yj-popup__close" data-yj-close aria-label="Kapat">&times;</button>
     <a class="yj-popup__link" href="/locations.php">
-      <img src="/img/popup.jpg"
+      <img src="/wp-content/uploads/revize/popup.jpg"
            alt="Yo-Ji yakında açılıyor: İstanbul Caddebostan, İzmir Balçova, Adana Seyhan"
            class="yj-popup__img" width="1024" height="1606">
     </a>
@@ -42,6 +71,11 @@
 
   function open() {
     pop.hidden = false;
+    try {   /* aynı tarayıcı bugün tekrar görmesin */
+      var d = new Date(); d.setHours(23, 59, 59, 999);
+      document.cookie = 'yj_popup=' + new Date().toISOString().slice(0, 10) +
+        '; expires=' + d.toUTCString() + '; path=/; SameSite=Lax';
+    } catch (e) {}
     document.body.classList.add('yj-popup-open');
     document.addEventListener('keydown', onKey);
   }

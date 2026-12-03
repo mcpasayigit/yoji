@@ -7,3 +7,6 @@ wp-content/cache/
 .DS_Store
 Thumbs.db
 *.swp
+
+# Popup IP kapısı (sunucuda oluşur, depoda tutulmaz)
+wp-content/uploads/.popup/

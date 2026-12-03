@@ -34,7 +34,7 @@ $yj_switch_label = $yj_lang === 'en' ? 'TR' : 'EN';
 	<meta charset="UTF-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-	<title><?= yj_h($yj_t(['tr' => 'Yo-Ji · Dondurulmuş Yoğurt & Açaí', 'en' => 'Yo-Ji · Frozen Yogurt & Açaí'])) ?></title>
+	<title>Yo-Ji Self Serve Frozen Yogurt</title>
 <link data-rocket-prefetch href="https://fonts.googleapis.com" rel="dns-prefetch">
 <link data-rocket-preload as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&#038;display=swap" rel="preload">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&#038;display=swap" media="print" onload="this.media=&#039;all&#039;" rel="stylesheet">
@@ -45,10 +45,10 @@ $yj_switch_label = $yj_lang === 'en' ? 'TR' : 'EN';
 	<link rel="canonical" href="https://yoji.com.tr/" />
 	<meta property="og:locale" content="tr_TR" />
 	<meta property="og:type" content="website" />
-	<meta property="og:title" content="Yo-Ji Frozen Yogurt" />
+	<meta property="og:title" content="Yo-Ji Self Serve Frozen Yogurt" />
 	<meta property="og:description" content="Frozen yogurt, açaí and all the toppings you love." />
 	<meta property="og:url" content="https://yoji.com.tr/" />
-	<meta property="og:site_name" content="Yo-Ji Frozen Yogurt" />
+	<meta property="og:site_name" content="Yo-Ji Self Serve Frozen Yogurt" />
 	<meta property="article:publisher" content="https://www.facebook.com/yojifrozen" />
 	<meta property="article:modified_time" content="2026-09-18T07:46:51+00:00" />
 	<meta property="og:image" content="https://yoji.com.tr/wp-content/uploads/revize/yoji-share.jpg" />
@@ -101,11 +101,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel="apple-touch-icon" href="https://yoji.com.tr/wp-content/uploads/2025/03/favcion-v2-300x300.png?v=1124b" />
 <link rel="shortcut icon" href="/favicon.ico?v=1124b" />
 <meta name="msapplication-TileImage" content="https://yoji.com.tr/wp-content/uploads/2025/03/favcion-v2-300x300.png" />
-	<link data-minify="1" href="https://yoji.com.tr/wp-content/themes/yochi/style.css?ver=1790480713" rel="stylesheet" />
-	<link data-minify="1" rel="stylesheet" href="https://yoji.com.tr/wp-content/themes/yochi/css/swiper-bundle.min.css?ver=1790480713" />
-	<link data-minify="1" rel="stylesheet" href="https://yoji.com.tr/wp-content/themes/yochi/css/aos.css?ver=1790480713" />
+	<link data-minify="1" href="https://yoji.com.tr/wp-content/themes/yoji/style.css?ver=1790480713" rel="stylesheet" />
+	<link data-minify="1" rel="stylesheet" href="https://yoji.com.tr/wp-content/themes/yoji/css/swiper-bundle.min.css?ver=1790480713" />
+	<link data-minify="1" rel="stylesheet" href="https://yoji.com.tr/wp-content/themes/yoji/css/aos.css?ver=1790480713" />
 	<link rel="stylesheet" href="/yoji-footer.css?v=1110" />
-	<script src='https://yoji.com.tr/wp-content/themes/yochi/js/jquery.min.js'></script>
+	<script src='https://yoji.com.tr/wp-content/themes/yoji/js/jquery.min.js'></script>
 	
 	
 	
@@ -115,7 +115,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	
 <style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><meta name="generator" content="WP Rocket 3.23.3.3" data-wpr-features="wpr_defer_js wpr_minify_concatenate_js wpr_preconnect_external_domains wpr_automatic_lazy_rendering wpr_oci wpr_minify_css wpr_cdn wpr_desktop" /></head>
 
-<body class="home wp-singular page-template page-template-main-camp page-template-main-camp-php page page-id-90 wp-theme-yochi">
+<body class="home wp-singular page-template page-template-main-camp page-template-main-camp-php page page-id-90">
 	
 		
 	<header  class="header">
@@ -155,7 +155,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<li class="menu-item"><a href="/story.php"><?= yj_h($yj_t(['tr' => 'Hikayemiz', 'en' => 'Our Story'])) ?></a></li>
 					<li class="menu-item"><a href="/locations.php"><?= yj_h($yj_t(['tr' => 'Şubeler', 'en' => 'Locations'])) ?></a></li>
 					<li class="menu-item"><a href="/contact.php"><?= yj_h($yj_t(['tr' => 'İletişim', 'en' => 'Contact'])) ?></a></li>
-					<li class="menu-item"><a href="/contact.php#yochi-faq"><?= yj_h($yj_t(['tr' => 'SSS', 'en' => 'FAQs'])) ?></a></li>
+					<li class="menu-item"><a href="/contact.php#yoji-faq"><?= yj_h($yj_t(['tr' => 'SSS', 'en' => 'FAQs'])) ?></a></li>
 					<li class="menu-item menu-item-lang"><a href="<?= yj_h($yj_switch_href) ?>" rel="nofollow"><?= $yj_switch_label ?></a></li>
 				</ul>
-			</div>	</div><link data-minify="1" rel="stylesheet" href="https://yoji.com.tr/wp-content/themes/yochi/css/camp.css?ver=1790480713" />
+			</div>	</div><link data-minify="1" rel="stylesheet" href="https://yoji.com.tr/wp-content/themes/yoji/css/camp.css?ver=1790480713" />

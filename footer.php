@@ -2,11 +2,14 @@
   <div class="yj-footer__main">
 
     <div class="yj-footer__intro">
-      <h2 class="yj-footer__title"><?= $yj_t(['tr' => 'Küçük bir mola,<br>senin tarzınla.', 'en' => 'A little break,<br>your way.']) ?></h2>
-      <p class="yj-footer__text"><?= yj_h($yj_t(['tr' => 'Ruh halini, damak zevkini, merakını sen getir. İlk karışımdan son toppinge kadar Yoji, her şeyden küçük bir molan.', 'en' => 'You bring your mood, your taste, your curiosity. From the first swirl to the last topping, Yoji is your little break from all that.'])) ?></p>
-      <p class="yj-footer__tag"><?= yj_h($yj_t(['tr' => 'Yoji. Hayatın Tadı.', 'en' => 'Yoji. Taste of Life.'])) ?></p>
+      <a class="yj-footer__logo" href="/" aria-label="Yo-Ji">
+        <img src="/wp-content/uploads/revize/yoji-logo-2026.png" alt="Yo-Ji" width="300" height="147" loading="lazy" decoding="async">
+      </a>
+      <h2 class="yj-footer__title"><?= $yj_t(['tr' => 'Yo-Ji ile hayata<br>lezzetli bir mola.', 'en' => 'A little break,<br>your taste.']) ?></h2>
+      <p class="yj-footer__text"><?= yj_h($yj_t(['tr' => 'Sen büyük bir merakla Yo-Ji’ye gelirsin. Biz malzemeleri getiririz.', 'en' => 'We bring the ingredients. You bring your taste and your curiosity.'])) ?></p>
+      <p class="yj-footer__tag"><?= yj_h($yj_t(['tr' => 'Yoji neşe getirir.', 'en' => 'Yo-Ji brings joy.'])) ?></p>
       <p class="yj-footer__loc">
-        <span><svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><?= yj_h($yj_t(['tr' => 'İzmir, Türkiye’de doğdu.', 'en' => 'Born in İzmir, Türkiye.'])) ?></span>
+        <span><svg class="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><?= yj_h($yj_t(['tr' => 'Alaçatı, Türkiye’de doğdu.', 'en' => 'Born in Alaçatı, Türkiye.'])) ?></span>
         <svg class="line" viewBox="0 0 160 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9c20-6 34 3 54-1s34 4 54-1 30 2 46-1"/></svg>
       </p>
     </div>
@@ -29,7 +32,7 @@
           <ul>
             <li><a href="/story.php"><?= yj_h($yj_t(['tr' => 'Hikayemiz', 'en' => 'Our Story'])) ?></a></li>
             <li><a href="/locations.php"><?= yj_h($yj_t(['tr' => 'Şubeler', 'en' => 'Locations'])) ?></a></li>
-            <li><a href="/contact.php#yochi-faq"><?= yj_h($yj_t(['tr' => 'SSS', 'en' => 'FAQs'])) ?></a></li>
+            <li><a href="/contact.php#yoji-faq"><?= yj_h($yj_t(['tr' => 'SSS', 'en' => 'FAQs'])) ?></a></li>
             <li><a href="/contact.php"><?= yj_h($yj_t(['tr' => 'İletişim', 'en' => 'Contact'])) ?></a></li>
           </ul>
         </div>
@@ -56,7 +59,7 @@
 </footer>
 
 <script type="speculationrules">
-{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/yochi/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/yoji/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
 <script id="wp-hooks-js" src="https://yoji.com.tr/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
 <script id="wp-i18n-js" src="https://yoji.com.tr/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
@@ -75,11 +78,34 @@ var cf7mls_object = {"ajax_url":"https://yoji.com.tr/wp-json/","is_rtl":"","disa
 </script>
 
 <!-- Tema JS paketi (Swiper, AOS + init, main.js). Kaynak tema klasöründe, cache bağımsız. -->
-<script src="https://yoji.com.tr/wp-content/themes/yochi/js/yochi-bundle.js" defer></script>
+<script src="https://yoji.com.tr/wp-content/themes/yoji/js/yoji-bundle.js" defer></script>
 <!-- Bundle'daki CF7 çekirdeği wpcf7.cached=1 ile geliyor ve sayfa yüklenince
      WordPress REST'ine "refill" isteği atıyor. Düz PHP sitede böyle bir uç nokta
      olmadığı için HTML dönüyor ve konsola JSON hatası düşüyor. Kapatıyoruz.
      (defer olduğu için bundle DOMContentLoaded'dan önce çalışır, load'dan önce yetişiriz.) -->
+<script>
+/* Menüde "Ürünler": ilk tık alt menüyü açar, ikinci tık sayfaya gider.
+   Alt menü zaten a.active+.sub-menu kuralıyla açılıyor. */
+document.addEventListener('DOMContentLoaded', function () {
+  var parents = document.querySelectorAll('#menu-main-menu .menu-item-has-children > a');
+  if (!parents.length) return;
+  parents.forEach(function (a) {
+    a.setAttribute('aria-expanded', 'false');
+    a.addEventListener('click', function (e) {
+      if (a.classList.contains('active')) return;   // ikinci tık -> yönlendir
+      e.preventDefault();
+      parents.forEach(function (o) { if (o !== a) { o.classList.remove('active'); o.setAttribute('aria-expanded','false'); } });
+      a.classList.add('active');
+      a.setAttribute('aria-expanded', 'true');
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('#menu-main-menu .menu-item-has-children')) return;
+    parents.forEach(function (o) { o.classList.remove('active'); o.setAttribute('aria-expanded','false'); });
+  });
+});
+</script>
+
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   if (!window.wpcf7) return;

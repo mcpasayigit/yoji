@@ -4,7 +4,7 @@ Yo-Ji Frozen Yogurt & Açaí sitesi (düz PHP + statik tema).
 
 ## Yapı
 - `index.html`, `*.php` — sayfalar (`header.php`/`footer.php` include edilir)
-- `img/`, `wp-content/themes/yochi/`, `wp-content/uploads/` — görseller ve tema
+- `img/`, `wp-content/themes/yoji/`, `wp-content/uploads/` — görseller ve tema
 - `yoji-footer.css` — footer stilleri
 
 ## Not
