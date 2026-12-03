@@ -76,7 +76,7 @@ body.page-template-page-faq .content-page hr {
   justify-content: center;
 }
 
-.donations .grid-box .yoji {
+.donations .grid-box .yj-float {
   min-width: 33%;
 }
 
@@ -5056,7 +5056,7 @@ form.cf7mls input.wpcf7-form-control.wpcf7-submit:hover {
   height: calc((100% - 30px) / 3) !important;
 }
 
-.yoji {
+.yj-float {
   animation: float 2s ease-in-out infinite;
 }
 
