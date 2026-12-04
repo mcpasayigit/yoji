@@ -2337,7 +2337,6 @@ div.sub-intro p {
   top: 0;
   left: 0;
   margin-left: -5%;
-  background: url(./img/yoji-cup-plain-1.png);
   background-size: 100%;
   background-repeat: no-repeat;
   background-position: center;
@@ -3838,7 +3837,6 @@ body.page-campaign .wpcf7-form .send-btn:before {
 }
 
 .yoji-chevron {
-  background: url(./img/yoji-chevron.svg);
   width: 185px;
   height: 155px;
   background-repeat: no-repeat !important;
@@ -3850,7 +3848,6 @@ body.page-campaign .wpcf7-form .send-btn:before {
 }
 
 .yoji-environment .yoji-chevron {
-  background: url(./img/yoji-chevron-down.svg);
   top: auto;
   bottom: 0;
   right: 0;
@@ -4271,7 +4268,6 @@ section .wrapper.environment_intro {
 .tubs-yo-ji {
   width: 200px;
   height: 280px;
-  background: url(./img/tubs-yo-ji.png);
   background-size: 100%;
   background-repeat: no-repeat;
   background-position: center;
@@ -4938,7 +4934,6 @@ form.cf7mls input.wpcf7-form-control.wpcf7-submit:hover {
 .ogg-yo-ji {
   width: 400px;
   height: 480px;
-  background: url(./img/ogg-yo-ji.png);
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100%;
@@ -9899,3 +9894,113 @@ div.sub-intro { background: none !important; }
 .contact-form-section .wpcf7-form select.contact-subject { width: 100%; }
 .contact-form-section .wpcf7-form p > .wpcf7-form-control-wrap:has(> select.contact-subject) { display: block; width: 100%; margin-top: 10px; }
 .contact-form-section .wpcf7-form input.your-name { width: min(100%, 420px); }
+
+/* ===================== REVİZE 1204 ===================== */
+
+/* --- Footer üstündeki gri bant: gövde arka planı krem yapıldı --- */
+body { background-color: #fdf4ec; }
+.faq-section { background-color: transparent; }
+
+/* --- Favorilerimiz: alt ve üstteki dalga hissi düzleştirildi --- */
+.wthats-section > .wave { display: none !important; }
+.wthats-section {
+  padding-top: clamp(38px, 4.6vw, 84px);
+  padding-bottom: clamp(44px, 5vw, 92px);
+}
+
+/* --- Ürün açıklaması: organik elips yerine yumuşak köşeli kart --- */
+.wthats-section .circle-yogurt-info {
+  width: min(420px, 84%);
+  height: auto;
+  left: 50%;
+  bottom: clamp(118px, 13vw, 196px);
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 20px 44px rgba(24, 40, 68, .13), 0 2px 8px rgba(24, 40, 68, .06);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  animation: none !important;
+  overflow: visible;
+  padding: clamp(30px, 3.2vw, 46px) clamp(22px, 2.4vw, 36px) clamp(26px, 2.8vw, 34px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transform: translateX(-50%) translateY(46px) !important;
+}
+.wthats-section .swiper-slide-active .circle-yogurt-info {
+  transform: translateX(-50%) translateY(0) !important;
+  background: #fff;
+}
+.wthats-section .circle-yogurt-info-name {
+  position: static;
+  width: 100%;
+  margin: 0;
+  color: #182844;
+}
+.wthats-section .circle-yogurt-info-description {
+  position: static;
+  width: 100%;
+  margin: 0;
+  color: #5c5951;
+}
+/* Kart ortalandığı için kap görseli de slayt içinde ortalandı */
+.wthats-section .image-yogurt-info {
+  left: 0 !important;
+  right: 0 !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* --- İkon efekti: Yo-Chi'deki dönme kaldırıldı, yumuşak zıplayan büyüme --- */
+.icon-info-home:hover,
+.product-info-section .icon:hover,
+.circle-pledge-image:hover,
+.icon-pledge:hover {
+  animation: none !important;
+}
+.icon-info-home,
+.product-info-section .icon {
+  transition: transform .42s cubic-bezier(.34, 1.56, .64, 1), filter .42s ease;
+  will-change: transform;
+}
+.icon-info-home:hover,
+.product-info-section .icon:hover {
+  transform: scale(1.14) translateY(-7px);
+  filter: drop-shadow(0 12px 18px rgba(24, 40, 68, .18));
+}
+
+/* --- İkonların yanındaki ürün görseli yukarı çıkıp ikonlarla hizalansın --- */
+/* Tema görsele top:-30% / right:-20% veriyordu; kap ikon bloğunun altına
+   sarkıyordu. Kaymalar sıfırlanıp üst kenarı ikon ızgarasıyla hizalandı. */
+.info-home-section .yj-fav-product {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+}
+.info-home-section .info-home-image {
+  display: block;
+  position: relative;
+  top: 0 !important;
+  right: 0 !important;
+  margin: 0 auto;
+  width: min(100%, 520px);
+  height: auto;
+}
+/* Tema .indent'e width:120% veriyor; ikonlar kap sütununa taşıp görselin
+   üstüne biniyordu. İkon ızgarası kendi sütununda tutuldu. */
+.info-home-section .grid-box.row-3.indent { width: 100%; }
+/* Görsel artık aşağı sarkmadığı için bölümün boşlukları toparlandı */
+.info-home-section {
+  padding-top: clamp(90px, 11vw, 190px) !important;
+  padding-bottom: clamp(56px, 6.5vw, 110px) !important;
+}
+
+/* Rulet görseli fotoğraf olduğu için yuvarlak köşeli karo gibi yerleşsin */
+.yj-hiw__card:first-child .yj-hiw__icon {
+  border-radius: 18px;
+  background-size: cover !important;
+  background-position: center !important;
+  box-shadow: 0 8px 18px rgba(24, 40, 68, .10);
+}

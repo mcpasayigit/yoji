@@ -84,25 +84,55 @@ var cf7mls_object = {"ajax_url":"https://yoji.com.tr/wp-json/","is_rtl":"","disa
      olmadığı için HTML dönüyor ve konsola JSON hatası düşüyor. Kapatıyoruz.
      (defer olduğu için bundle DOMContentLoaded'dan önce çalışır, load'dan önce yetişiriz.) -->
 <script>
-/* Menüde "Ürünler": ilk tık alt menüyü açar, ikinci tık sayfaya gider.
-   Alt menü zaten a.active+.sub-menu kuralıyla açılıyor. */
+/* Menüde "Ürünler": üzerine gelince alt menü açılır (fare destekleyen cihazlarda),
+   dokunmatikte ilk dokunuş açar, ikincisi sayfaya gider.
+   Tema paketi menü linklerine kendi yönlendirmesini bağladığı için dinleyiciyi
+   YAKALAMA (capture) aşamasında kuruyoruz; aksi halde direkt sayfaya gidiyor. */
 document.addEventListener('DOMContentLoaded', function () {
-  var parents = document.querySelectorAll('#menu-main-menu .menu-item-has-children > a');
+  var menu = document.getElementById('menu-main-menu');
+  if (!menu) return;
+  var parents = menu.querySelectorAll('.menu-item-has-children > a');
   if (!parents.length) return;
-  parents.forEach(function (a) {
-    a.setAttribute('aria-expanded', 'false');
-    a.addEventListener('click', function (e) {
-      if (a.classList.contains('active')) return;   // ikinci tık -> yönlendir
-      e.preventDefault();
-      parents.forEach(function (o) { if (o !== a) { o.classList.remove('active'); o.setAttribute('aria-expanded','false'); } });
-      a.classList.add('active');
-      a.setAttribute('aria-expanded', 'true');
+
+  function closeAll(except) {
+    parents.forEach(function (o) {
+      if (o === except) return;
+      o.classList.remove('active');
+      o.setAttribute('aria-expanded', 'false');
     });
-  });
+  }
+  function openOne(a) {
+    closeAll(a);
+    a.classList.add('active');
+    a.setAttribute('aria-expanded', 'true');
+  }
+
+  parents.forEach(function (a) { a.setAttribute('aria-expanded', 'false'); });
+
+  /* capture: tema paketinin kendi click yonlendirmesinden once calissin */
   document.addEventListener('click', function (e) {
-    if (e.target.closest('#menu-main-menu .menu-item-has-children')) return;
-    parents.forEach(function (o) { o.classList.remove('active'); o.setAttribute('aria-expanded','false'); });
-  });
+    var a = e.target.closest ? e.target.closest('#menu-main-menu .menu-item-has-children > a') : null;
+    if (a) {
+      if (a.classList.contains('active')) return;   /* zaten acik -> sayfaya git */
+      e.preventDefault();
+      e.stopPropagation();
+      openOne(a);
+      return;
+    }
+    if (!e.target.closest || !e.target.closest('#menu-main-menu .menu-item-has-children')) closeAll(null);
+  }, true);
+
+  /* fare destekleyen cihazlarda uzerine gelince acilsin */
+  if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    parents.forEach(function (a) {
+      var li = a.parentElement;
+      li.addEventListener('mouseenter', function () { openOne(a); });
+      li.addEventListener('mouseleave', function () {
+        a.classList.remove('active');
+        a.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
 });
 </script>
 

@@ -26,12 +26,12 @@ include 'header.php';
          </div>
 
          <div class="row-list no-animate" data-aos="fade-up" data-aos-delay="800" data-aos-duration="600" data-aos-once="true">
-            <a href="mailto:franchise@yoji.com.tr">
+            <a href="https://wa.me/905322314198?text=Merhaba%2C%20Yo-Ji%20franchise%20f%C4%B1rsatlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
                <div class="row" style="background: url(/wp-content/uploads/revize/franchise.jpg);"></div>
                <span class="name-links name-links--below"><span class="underlined" data-aos="line-text"><b><?= yj_h($yj_t(['tr' => 'Franchise', 'en' => 'Franchising'])) ?></b></span></span>
             </a>
             <p style="text-align: center;"><?= yj_h($yj_t(['tr' => 'Kendi Yoji şubeni açmak ister misin? Franchise fırsatlarımız hakkında konuşmak ve seni tanımak isteriz. Bizimle iletişime geç!', 'en' => 'Interested in opening your own Yoji? We offer franchise opportunities and would love to hear from you. Get in touch!'])) ?></p>
-            <a href="mailto:franchise@yoji.com.tr" class="read-more"><?= yj_h($yj_t(['tr' => 'BİLGİ AL', 'en' => 'ENQUIRE NOW'])) ?></a>
+            <a href="https://wa.me/905322314198?text=Merhaba%2C%20Yo-Ji%20franchise%20f%C4%B1rsatlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="read-more"><?= yj_h($yj_t(['tr' => 'BİLGİ AL', 'en' => 'ENQUIRE NOW'])) ?></a>
          </div>
 
       </div>
