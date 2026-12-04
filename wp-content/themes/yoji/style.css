@@ -10004,3 +10004,17 @@ body { background-color: #fdf4ec; }
   background-position: center !important;
   box-shadow: 0 8px 18px rgba(24, 40, 68, .10);
 }
+
+/* Form gönderildiğinde boş alan yerine teşekkür mesajı görünsün */
+.contact-form-section .wpcf7-form.sent .wpcf7-response-output {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  border: 0;
+  margin: 0;
+  padding: 18px 0 0;
+  color: #182844;
+  font-size: clamp(16px, 1.4vw, 20px);
+  line-height: 1.45;
+  text-align: center;
+}

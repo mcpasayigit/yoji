@@ -269,6 +269,11 @@ include 'header.php';
 (function () {
   var form = document.getElementById('yj-wa-form');
   if (!form) return;
+  var YJ_SENT_MSG = <?= json_encode($yj_t([
+    'tr' => 'Teşekkürler! Mesajın WhatsApp\'ta açıldı; oradan gönderebilirsin.',
+    'en' => 'Thanks! Your message is open in WhatsApp \u2014 just hit send there.'
+  ]), JSON_UNESCAPED_UNICODE) ?>;
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     /* Temadaki CF7 çekirdeği de bu forma submit dinleyicisi bağlıyor ve forma
@@ -295,9 +300,15 @@ include 'header.php';
       f.message.value.trim();
     var url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(text);
     form.classList.add('sent');
+    var out = form.querySelector('.wpcf7-response-output');
+    if (out) { out.textContent = YJ_SENT_MSG; out.hidden = false; }
     var w = window.open(url, '_blank');
     if (w) { w.opener = null; } else { window.location.href = url; }
-    setTimeout(function () { form.classList.remove('sent'); form.reset(); }, 6000);
+    setTimeout(function () {
+      form.classList.remove('sent');
+      form.reset();
+      if (out) { out.textContent = ''; }
+    }, 6000);
   });
   form.addEventListener('input', function (e) { e.target.classList.remove('wpcf7-not-valid'); });
 })();
