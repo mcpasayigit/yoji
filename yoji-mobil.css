@@ -6,10 +6,26 @@
 
 @media (max-width: 860px) {
 
+  /* ---------- 0. HEADER · logo ---------- */
+  .logo {
+    width: 130px !important;
+    max-width: 130px !important;
+    height: auto !important;
+  }
+
   /* ---------- 1. ANASAYFA · "Senin Yo-Ji'nde hangi lezzetler var?" ---------- */
   /* Kart alçaktı, yazı fotoğrafın üstüne biniyordu. Kart yükseltildi ve
      metnin arkasındaki krem perde güçlendirildi. */
-  .home-menu-slider .swiper-slide { height: auto !important; }
+  /* Başlık sağa yaslıydı */
+  .home-menu-slider .title-text,
+  .home-menu-slider .wrapper > .title-text { text-align: center !important; }
+  /* Kart fotoğrafları gerçek boyutunda ve sol üste yaslı duruyordu, kesiliyordu */
+  .home-menu-slider .swiper-slide {
+    height: auto !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
   .home-menu-slider .swiper-slide > a {
     display: block;
     min-height: 196px;
@@ -77,11 +93,18 @@
   .wthats-section { padding-top: 30px !important; padding-bottom: 46px !important; }
 
   /* ---------- 3. ANASAYFA · İkon bloğu ---------- */
+  /* Bölüm -100px yukarı çekiliyordu; favoriler bölümünün üstüne binip
+     ikonların tepesini kesiyordu. */
+  .info-home-section { margin-top: 0 !important; }
   .info-home-section .info-home-image { max-width: 300px; margin-top: 10px; }
   .info-home-section { padding-top: 54px !important; padding-bottom: 46px !important; }
 
   /* ---------- 4. ÜRÜNLER · bölüm başlıkları ve açıklamalar ---------- */
   /* Bazı başlık/açıklamalar sola yaslıydı, bazıları ortalıydı. */
+  .yogurt-section .title-text,
+  .toppings-section .title-text,
+  .yogurt-section .row > .title-text,
+  .toppings-section .row > .title-text,
   .yogurt-section .description,
   .yogurt-section .description p,
   .toppings-section .description,
@@ -138,8 +161,8 @@
     height: 100% !important;
     top: 0 !important;
     opacity: .5;
-    background-size: contain !important;
-    background-position: center 46% !important;
+    background-size: cover !important;
+    background-position: center 42% !important;
   }
 }
 
