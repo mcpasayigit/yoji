@@ -1,0 +1,151 @@
+/* ============================================================
+   Yo-Ji · MOBİL DÜZENLEME
+   Yalnızca dar ekranlarda uygulanır. Masaüstü görünüm
+   bu dosyadan hiçbir şekilde etkilenmez.
+   ============================================================ */
+
+@media (max-width: 860px) {
+
+  /* ---------- 1. ANASAYFA · "Senin Yo-Ji'nde hangi lezzetler var?" ---------- */
+  /* Kart alçaktı, yazı fotoğrafın üstüne biniyordu. Kart yükseltildi ve
+     metnin arkasındaki krem perde güçlendirildi. */
+  .home-menu-slider .swiper-slide { height: auto !important; }
+  .home-menu-slider .swiper-slide > a {
+    display: block;
+    min-height: 196px;
+    padding-top: 16px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+  .home-menu-slider .swiper-slide.light > a:after,
+  .home-menu-slider .swiper-slide > a:after {
+    background: linear-gradient(to bottom,
+      rgba(253, 244, 236, .96) 0%,
+      rgba(253, 244, 236, .88) 44%,
+      rgba(253, 244, 236, 0) 100%) !important;
+    height: 60% !important;
+  }
+  .home-menu-slider .swiper-slide .text-box {
+    width: 86% !important;
+    margin: 0 auto !important;
+    text-align: center;
+  }
+  .home-menu-slider .swiper-slide .title-text {
+    font-size: 19px !important;
+    line-height: 1.16 !important;
+    margin: 0 0 4px !important;
+    color: #182844 !important;
+  }
+  .home-menu-slider .swiper-slide .text-box p {
+    font-size: 13px !important;
+    line-height: 1.32 !important;
+    margin: 0 !important;
+    color: #4f4b45 !important;
+  }
+
+  /* ---------- 2. ANASAYFA · Favorilerimiz ---------- */
+  /* Kap görseli masaüstü ölçüsüyle (300px) geliyordu; dar slayttan taşıp
+     komşu kaplarla çakışıyor, açıklama kartı kabın üstüne biniyordu. */
+  .wthats-section .whats-home-slider { --yj-cup-h: clamp(200px, 30vw, 300px); }
+  .wthats-section .whats-home-slider .image-yogurt-info {
+    width: 100% !important;
+    height: var(--yj-cup-h) !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: auto !important;
+    margin: 0 !important;
+    background-size: contain !important;
+    background-position: center bottom !important;
+  }
+  .wthats-section .whats-home-slider .swiper-slide,
+  .wthats-section .whats-home-slider .yogurt-preview {
+    height: calc(var(--yj-cup-h) + 142px) !important;
+    min-height: 0 !important;
+  }
+  /* Açıklama kartı yalnız etkin slaytta görünür; kabın altında ortalansın */
+  .wthats-section .circle-yogurt-info {
+    width: min(300px, 80vw) !important;
+    bottom: auto !important;
+    top: calc(var(--yj-cup-h) + 8px) !important;
+    left: 50% !important;
+    padding: 18px 16px 20px !important;
+    border-radius: 22px !important;
+  }
+  .wthats-section .circle-yogurt-info-name { font-size: 18px !important; line-height: 1.2 !important; }
+  .wthats-section .circle-yogurt-info-description { font-size: 13.5px !important; line-height: 1.35 !important; }
+  .wthats-section { padding-top: 30px !important; padding-bottom: 46px !important; }
+
+  /* ---------- 3. ANASAYFA · İkon bloğu ---------- */
+  .info-home-section .info-home-image { max-width: 300px; margin-top: 10px; }
+  .info-home-section { padding-top: 54px !important; padding-bottom: 46px !important; }
+
+  /* ---------- 4. ÜRÜNLER · bölüm başlıkları ve açıklamalar ---------- */
+  /* Bazı başlık/açıklamalar sola yaslıydı, bazıları ortalıydı. */
+  .yogurt-section .description,
+  .yogurt-section .description p,
+  .toppings-section .description,
+  .toppings-section .description p {
+    text-align: center !important;
+  }
+  .yj-sauces-heading {
+    text-align: center !important;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .yj-sauces-title,
+  .yj-sauces-intro { text-align: center !important; }
+
+  /* ---------- 5. ŞUBELER · Türkiye haritası ---------- */
+  /* Harita küçüktü, etiketler okunmuyor ve üst üste biniyordu.
+     Mobilde yalnızca şehir adları kalıyor, semt adları gizleniyor. */
+  .yj-map {
+    width: 100%;
+    margin: 20px auto 34px;
+  }
+  .yj-map svg { width: 100%; }
+  .yj-map__sub { display: none; }
+  .yj-map__label { font-size: 34px; font-weight: 800; }
+  .yj-map__halo { r: 18; }
+  .yj-map__dot { r: 9; stroke-width: 3; }
+
+  /* ---------- 6. İLETİŞİM · Kariyer / Franchise ---------- */
+  .contact-section .link-box-yoji { gap: 26px; }
+  .contact-section .link-box-yoji .row-list { width: 100%; }
+  .contact-section .link-box-yoji .row {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 10;
+    background-size: cover !important;
+    background-position: center !important;
+    border-radius: 14px;
+  }
+  .contact-section .link-box-yoji .name-links--below { font-size: 26px !important; }
+
+  /* SSS başlığı diğerleriyle aynı hizaya gelsin */
+  .faq-section .title-text,
+  .faq-section h2,
+  .faq-section h3 {
+    text-align: center !important;
+    font-size: 34px !important;
+    margin-bottom: 14px !important;
+  }
+
+  /* ---------- 7. HİKAYEMİZ · silüet kap ---------- */
+  /* Mobilde kap okunmuyor, soluk bir dikdörtgen gibi duruyordu. */
+  .heart-section .wrapper:before {
+    height: 100% !important;
+    top: 0 !important;
+    opacity: .5;
+    background-size: contain !important;
+    background-position: center 46% !important;
+  }
+}
+
+/* ---------- Dar telefonlar ---------- */
+@media (max-width: 480px) {
+  .home-menu-slider .text-box .title-text { font-size: 17px !important; }
+  .wthats-section .circle-yogurt-info { width: min(280px, 84vw) !important; }
+  .yj-map__label { font-size: 40px; }
+}

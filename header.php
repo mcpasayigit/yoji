@@ -103,6 +103,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	<link data-minify="1" rel="stylesheet" href="https://yoji.com.tr/wp-content/themes/yoji/css/swiper-bundle.min.css?ver=1790480713" />
 	<link data-minify="1" rel="stylesheet" href="https://yoji.com.tr/wp-content/themes/yoji/css/aos.css?ver=1790480713" />
 	<link rel="stylesheet" href="/yoji-footer.css?v=1110" />
+<link rel="stylesheet" href="/yoji-mobil.css?v=1205" />
 	<script src='https://yoji.com.tr/wp-content/themes/yoji/js/jquery.min.js'></script>
 	
 	
@@ -143,7 +144,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<ul id="menu-main-menu" class="main-menu">
 					<li class="menu-item menu-item-has-children">
 						<a href="/products.php"><?= yj_h($yj_t(['tr' => 'Ürünler', 'en' => 'Products'])) ?></a>
-						<ul class="sub-menu">
+						<button type="button" class="yj-sub-toggle" aria-expanded="false" aria-controls="yj-sub-products" aria-label="<?= yj_h($yj_t(['tr' => 'Alt menüyü aç', 'en' => 'Open submenu'])) ?>"></button>
+						<ul class="sub-menu" id="yj-sub-products">
 							<li class="menu-item"><a href="/products.php#frozen-yogurt"><?= yj_h($yj_t(['tr' => 'Dondurulmuş Yoğurt', 'en' => 'Frozen Yogurt'])) ?></a></li>
 							<li class="menu-item"><a href="/products.php#fruits"><?= yj_h($yj_t(['tr' => 'Meyveler', 'en' => 'Fruits'])) ?></a></li>
 							<li class="menu-item"><a href="/products.php#toppings"><?= yj_h($yj_t(['tr' => 'Toppingler', 'en' => 'Toppings'])) ?></a></li>
