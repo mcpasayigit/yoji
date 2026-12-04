@@ -10036,38 +10036,21 @@ body { background-color: #fdf4ec; }
 #menu-main-menu .menu-item-has-children > a { flex: 0 0 auto; }
 #menu-main-menu .yj-sub-toggle {
   flex: 0 0 auto;
-  width: 38px;
-  height: 38px;
+  width: 30px;
+  height: 46px;
   padding: 0;
   margin: 0;
   border: 0;
-  border-radius: 50%;
-  background: rgba(24, 40, 68, .07);
+  background: url(/wp-content/uploads/revize/swoosh-down.png) center/contain no-repeat;
   cursor: pointer;
-  position: relative;
-  transition: background .25s ease, transform .3s cubic-bezier(.2,.8,.3,1);
+  transition: transform .3s cubic-bezier(.2, .8, .3, 1), opacity .25s ease;
   -webkit-appearance: none;
   appearance: none;
 }
-#menu-main-menu .yj-sub-toggle:hover { background: rgba(24, 40, 68, .14); }
-#menu-main-menu .yj-sub-toggle:focus-visible { outline: 2px solid #81B2E0; outline-offset: 2px; }
-#menu-main-menu .yj-sub-toggle:before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 9px;
-  height: 9px;
-  margin: -6px 0 0 -5px;
-  border-right: 2.2px solid #182844;
-  border-bottom: 2.2px solid #182844;
-  transform: rotate(45deg);
-  transition: transform .3s cubic-bezier(.2,.8,.3,1);
-}
-#menu-main-menu .menu-item-has-children.is-open .yj-sub-toggle:before {
-  transform: rotate(-135deg);
-  margin-top: -2px;
-}
+#menu-main-menu .yj-sub-toggle:hover { opacity: .7; }
+#menu-main-menu .yj-sub-toggle:focus-visible { outline: 2px solid #81B2E0; outline-offset: 3px; }
+#menu-main-menu .menu-item-has-children.is-open .yj-sub-toggle { transform: rotate(180deg); }
+
 /* Alt menü yalnız .is-open ile açılır */
 #menu-main-menu .menu-item-has-children > .sub-menu { display: none; }
 #menu-main-menu .menu-item-has-children.is-open > .sub-menu { display: block; }
